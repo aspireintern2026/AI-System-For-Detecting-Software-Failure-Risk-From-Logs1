@@ -1,0 +1,21 @@
+timestamp,log_level,message,if_score
+2024-01-01 00:03:18,CRITICAL,Service unavailable: UserService is down,-0.6568847996710556
+2024-01-01 00:07:09,CRITICAL,Security breach attempt detected,-0.6786904097899698
+2024-01-01 00:23:24,CRITICAL,Watchdog timeout: restarting service,-0.6619776190418287
+2024-01-01 00:29:20,CRITICAL,Out of memory: killing process,-0.6657715765422253
+2024-01-01 00:12:47,CRITICAL,Service unavailable: PaymentService is down,-0.7134687999296462
+2024-01-01 00:09:09,CRITICAL,Disk full: cannot write to /tmp,-0.647839185176012
+2024-01-01 01:02:32,CRITICAL,Watchdog timeout: restarting service,-0.67016985196466
+2024-01-01 01:04:36,CRITICAL,Out of memory: killing process,-0.6607551148102839
+2024-01-01 00:28:32,CRITICAL,Out of memory: killing process,-0.6936982673678647
+2024-01-01 00:40:40,ERROR,Database connection timeout,-0.616712724765453
+2024-01-01 00:25:48,CRITICAL,Security breach attempt detected,-0.6822142050192915
+2024-01-01 00:40:12,CRITICAL,Database replication lag critical: 4278ms,-0.6668162020416
+2024-01-01 02:17:12,CRITICAL,Out of memory: killing process,-0.6852457962818089
+2024-01-01 01:28:12,ERROR,NullPointerException in module DataService,-0.6029486496310098
+2024-01-01 02:30:45,CRITICAL,Out of memory: killing process,-0.6755544082251764
+2024-01-01 02:36:56,CRITICAL,Deadlock detected in database,-0.666766643583966
+2024-01-01 03:24:15,CRITICAL,Security breach attempt detected,-0.6894311776762452
+2024-01-01 03:37:36,CRITICAL,Out of memory: killing process,-0.6586912795319098
+2024-01-01 01:17:55,CRITICAL,Database replication lag critical: 187ms,-0.6532472213361655
+2024-01-01 00:23:30,CRITICAL,Service unavailable: UserService is down,-0.6463462607050086
